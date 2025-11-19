@@ -1,0 +1,21 @@
+.pokemonName {
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.imageContainer {
+  margin-bottom: 20px;
+}
+
+.pokemonImage {
+  max-width: 200px;
+  height: auto;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+.shinyDescription {
+  color: black;
+}

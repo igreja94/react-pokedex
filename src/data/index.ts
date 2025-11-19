@@ -1,0 +1,1 @@
+export { pokemonList } from './list';
